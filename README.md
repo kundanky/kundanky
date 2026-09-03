@@ -6,6 +6,6 @@ BA LL.B. student exploring software engineering and AI/ML.
 - ⚙️ Next: Backend Development
 - 🤖 Building toward AI/ML
 - 🚀 Building projects in public
-- 💻 GitHub | Open Source | Hackathons
+- 💻 GitHub | Open Source |
 
 📍 Pune, India
