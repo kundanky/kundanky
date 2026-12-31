@@ -31,4 +31,3 @@ Python · SQL · TypeScript · OOP · IRAC legal research · Contract drafting
 
 - 🌐 Portfolio: [kundanky.vercel.app](https://kundanky.vercel.app)
 - 💼 LinkedIn: [linkedin.com/in/kundanky](https://www.linkedin.com/in/kundanky)
-- 🛠️ Keplix AI: [keplixai.vercel.app](https://keplixai.vercel.app)
